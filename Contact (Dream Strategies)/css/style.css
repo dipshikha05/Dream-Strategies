@@ -1,0 +1,372 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'AvantGarde BK BT', sans-serif;
+}
+
+.get-in-touch {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center; 
+  justify-content: center;
+  overflow: hidden;
+}
+
+.form-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.touch-container {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;
+  position: relative;
+  z-index: 2;
+}
+
+.touch-text {
+  width: 45%;
+  margin-top: -24%;
+  margin-left: -10%;
+}
+
+.touch-text h1 {
+  color: #000;
+  font-size: 110px; 
+  font-weight: 400;
+  line-height: 0.9;
+  text-transform: capitalize;
+  margin-bottom: 40px;
+}
+
+.touch-text p {
+  color: #000;
+  font-size: 20px;
+  max-width: 350px; 
+  line-height: 1.3;
+}
+
+.touch-form-box {
+display: flex;
+width: 694px;
+height: 659px;
+padding: 41px 45px 41px 46px;
+justify-content: center;
+align-items: center;
+border-radius: 20px;
+background: rgba(255, 255, 255, 0.10);
+margin-right: -12%;
+}
+
+.touch-form-box h2 {
+color: #000;
+-webkit-text-stroke-width: 0.2px;
+-webkit-text-stroke-color: #000;
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: 27.867px;
+letter-spacing: 0.186px;
+  margin-bottom: 25px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px 20px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 12px; 
+  background: rgba(255, 255, 255, 0.25);
+  color: #000;
+  font-size: 14px;
+}
+
+input::placeholder, textarea::placeholder {
+color: #000;
+-webkit-text-stroke-width: 0.2px;
+-webkit-text-stroke-color: #000;
+font-family: "AvantGarde Bk BT";
+font-size: 13.933px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+letter-spacing: 0.139px;
+opacity: 0.5;
+}
+
+textarea {
+  height: 180px;
+  resize: none;
+  border-radius: 15px;
+}
+
+.checkbox-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 15px 0 25px 0;
+}
+
+.checkbox-wrapper input[type="checkbox"] {
+  width: auto;
+  margin: 0;
+  cursor: pointer;
+}
+
+.checkbox-wrapper label {
+color: #FFF;
+font-size: 14.862px;
+font-style: normal;
+font-weight: 400;
+line-height: 25.266px; 
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 18px;
+  background: #00365c; 
+  color: white;
+  border: none;
+  border-radius: 50px; 
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: #002540;
+}
+
+
+/*Map section */
+.contact-section {
+  padding: 60px 40px;
+  color: #000;
+  background: #fff;
+  border-top-left-radius: 60px;
+  border-top-right-radius: 60px;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 181px; 
+  margin-bottom: 40px;
+  margin-left: 2%;
+}
+
+.contact-btn {
+  width: 283px;
+  height: 66px;
+  border-radius: 42px;
+  background: rgba(1, 58, 97, 0.20);
+  color: #003A61;
+  font-size: 22px;
+  border: none;
+  cursor: pointer;
+}
+
+.instruction {
+color: #000;
+font-size: 28px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+
+.map-area {
+  margin: 100px auto;
+  position: relative;
+  width: 100%;
+  max-width: 1216px;
+  height: 458px;
+}
+
+.map-placeholder {
+  background: #D9D9D9;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.map-label {
+  position: absolute;
+  right: -30px;
+  top: -47px;
+  background: #fff;
+  padding: 30px 60px;
+  border: 1px solid #e6e5e5;
+  color: #003A61;
+}
+
+.map-arrow {
+  position: absolute;
+  right: -16px;
+  top: -17px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 50px;
+  text-align: center;
+  align-items: start; 
+}
+
+.contact-item, .contact-item2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: flex-start;
+}
+
+.contact-item2 {
+  border-right: 1px solid rgba(0, 0, 0, 0.31);
+  border-left: 1px solid rgba(0, 0, 0, 0.31);
+  padding: 0 20px; 
+}
+
+.contact-grid h4, .contact-grid p, .contact-grid i {
+  margin: 5px 0;
+}
+
+@media (max-width: 1200px) {
+  .touch-text {
+    margin-left: 0;
+    margin-top: 0;
+    width: 40%;
+  }
+  
+  .touch-form-box {
+    margin-right: 0;
+    width: 55%;
+    height: auto; 
+  }
+
+  .contact {
+    gap: 80px;
+  }
+}
+
+@media (max-width: 992px) {
+  .touch-container {
+    flex-direction: column;
+    gap: 50px;
+    padding: 60px 5%;
+  }
+
+  .touch-text, .touch-form-box {
+    width: 100%;
+    text-align: left;
+  }
+
+  .touch-text h1 {
+    font-size: 80px;
+  }
+
+  .contact {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .instruction {
+    font-size: 24px;
+  }
+
+  .map-label {
+    right: 0;
+    padding: 20px 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .get-in-touch {
+    padding: 60px 0;
+  }
+
+  .touch-text h1 {
+    font-size: 60px;
+    line-height: 1.1;
+  }
+
+  .touch-form-box {
+    padding: 30px 25px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .contact-item, .contact-item2 {
+    padding: 40px 0;
+    width: 100%;
+    border: none;
+  }
+
+  .contact-item2 {
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  }
+
+  .map-area {
+    height: 300px;
+    margin: 50px 0;
+  }
+
+  .map-label {
+    position: relative;
+    top: 0;
+    right: 0;
+    width: 100%;
+    text-align: center;
+    border: 1px solid #eee;
+  }
+
+  .map-arrow {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .touch-text h1 {
+    font-size: 45px;
+  }
+
+  .touch-form-box h2 {
+    font-size: 20px;
+  }
+
+  .contact-btn {
+    width: 100%;
+    height: 55px;
+    font-size: 18px;
+  }
+}
