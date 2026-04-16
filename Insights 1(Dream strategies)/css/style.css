@@ -1,0 +1,409 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'AvantGarde Bk BT', sans-serif; 
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center; 
+  overflow: hidden;
+}
+
+.bg-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+    background: linear-gradient(to left, 
+    rgba(164, 201, 57, 0.9) 0%, 
+    rgba(164, 201, 57, 0.8) 40%, 
+    rgba(164, 201, 57, 0) 70%);
+}
+
+
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 10%;
+}
+
+.left-box {
+width: 70%;
+    margin-top: -14%;
+    margin-left: -28%;
+}
+
+.left-box h1 {
+color: #000;
+font-size: 100px;
+font-style: normal;
+font-weight: 400;
+line-height: 98px; 
+}
+
+.left-box p {
+color: #000;
+font-size: 22px;
+font-style: normal;
+font-weight: 400;
+line-height: 30px; 
+letter-spacing: 0.396px;
+margin-top: 10%;
+margin-bottom: 10%;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: #003A61;
+  color: #ffffff;
+  padding: 21px 56px 20px 56px;
+  border-radius: 100px;
+  border: 1px solid rgba(255, 255, 255, 0.00);
+  text-decoration: none;
+  font-size: 13.2px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #002a47;
+}
+
+
+.main-content-wrapper {
+  background-color: #fff;
+  border-radius: 60px 60px 0 0;
+  margin-top: -60px; 
+  position: relative;
+  z-index: 10;
+  padding: 80px 8%;
+}
+
+.insights-header {
+  margin-bottom: 60px;
+}
+
+.header-top-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 181px;
+  margin-bottom: 50px;
+  margin-left: 10%;
+}
+
+.pill-category {
+  color: #003A61;
+  font-size: 18px;
+  border-radius: 42px;
+background: rgba(1, 58, 97, 0.20);
+display: flex;
+width: 283px;
+height: 66px;
+padding: 20px 30px 20px 31px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+font-weight: 400;
+}
+
+.header-description {
+  font-size: 26px;
+  color: #1a1a1a;
+  line-height: 1.3;
+}
+
+.filter-nav {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-left: 10%;
+}
+
+.filter-pill {
+  padding: 10px 25px;
+  border-radius: 50px;
+  border: 1px solid #ccc;
+  background: transparent;
+  cursor: pointer;
+  color: #555;
+  font-size: 14px;
+}
+
+.filter-pill.active {
+  background-color: #1D1D42;
+  color: #fff;
+  border-color: #1D1D42;
+}
+
+.insights-grid-section {
+  padding: 80px 10%;
+}
+
+.grid-row {
+  display: grid;
+  gap: 40px;
+  margin-bottom: 40px;
+  align-items: start;
+}
+
+.feature-row {
+  grid-template-columns: 1.8fr 1.2fr;
+  margin-bottom: 100px;
+}
+
+.standard-row {
+  grid-template-columns: 1fr 1fr;
+  margin-left: 5%;
+}
+
+.offset-column {
+  margin-top: 80px; 
+}
+
+.feature-card {
+  position: relative;
+}
+
+.feature-card .card-visual {
+  height: 520px;
+  background: #d9d9d9;
+  border-radius: 16px;
+}
+
+.feature-card .card-content {
+  position: absolute;
+  bottom: 40px;
+  left: 30px;
+}
+
+.feature-card h3 {
+color: #003A61;
+-webkit-text-stroke-width: 0.19px;
+-webkit-text-stroke-color: #003A61;
+font-size: 22.956px;
+font-style: normal;
+font-weight: 400;
+line-height: 30.607px;
+margin-bottom: 8px;
+}
+
+
+.feature-card p{
+color: #6B6B6B;
+font-size: 19.13px;
+font-style: normal;
+font-weight: 400;
+line-height: 19.13px; /* 100% */
+letter-spacing: -0.144px;
+}
+
+.feature-card .arrow {
+  position: absolute;
+  right: -236px;
+  bottom: 10px;
+  font-size: 30px;
+}
+
+.blue-card .blue{
+  color: #ACDEFF;
+-webkit-text-stroke-width: 0.2px;
+-webkit-text-stroke-color: #ACDEFF;
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: 32px;
+}
+
+.blue-card p {
+  color: #FFF;
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: 20px;
+letter-spacing: -0.15px;
+}
+
+.standard-card .card-visual {
+  height: 350px;
+  background: #d9d9d9;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  width: 583.454px;
+height: 346.247px;
+}
+
+.standard-card h3 {
+color: #003A61;
+-webkit-text-stroke-width: 0.19px;
+-webkit-text-stroke-color: #003A61;
+font-size: 22.956px;
+font-style: normal;
+font-weight: 400;
+line-height: 30.607px;
+  margin-bottom: 5px;
+}
+
+.standard-card p {
+color: #6B6B6B;
+font-size: 19.13px;
+font-style: normal;
+font-weight: 400;
+line-height: 19.13px;
+letter-spacing: -0.144px;
+}
+
+.blue-subgrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 46px;
+}
+
+.blue-card {
+  background: #003d5b;
+  border-radius: 10px;
+  padding: 25px;
+  color: #fff;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+  width: 320px;
+height: 243px;
+    gap: 10px;
+}
+
+.icon-circle {
+  margin-top: auto;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 1400px) {
+  .left-box {
+    margin-left: -15%; 
+  }
+}
+
+@media (max-width: 1399px) {
+  .left-box {
+    margin-left: 0;
+    margin-top: 0;
+    width: 60%;
+  }
+
+  .header-top-row, .filter-nav, .standard-row {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 992px) {
+  .hero {
+    height: auto;
+    min-height: 70vh;
+    padding: 80px 0;
+  }
+
+  .container {
+    padding: 0 5%;
+  }
+
+  .left-box {
+    width: 80%;
+  }
+
+  .left-box h1 {
+    font-size: 64px;
+    line-height: 1.1;
+  }
+
+  .main-content-wrapper {
+    margin-top: -40px;
+    padding: 60px 5%;
+  }
+
+  .header-top-row {
+    gap: 40px;
+  }
+
+  .grid-row, .feature-row, .standard-row {
+    grid-template-columns: 1fr; 
+    gap: 40px;
+  }
+
+  .standard-card .card-visual {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (max-width: 768px) {
+  .left-box h1 {
+    font-size: 48px;
+  }
+
+  .header-top-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .pill-category {
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .blue-subgrid {
+    grid-template-columns: 1fr; 
+  }
+
+  .feature-card .arrow {
+    position: static;
+    display: block;
+    margin-top: 15px;
+    text-align: right;
+  }
+}
+
+@media (max-width: 554px) {
+  .left-box h1 {
+    font-size: 38px;
+  }
+
+  .left-box p {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .btn-primary {
+    width: 100%;
+    text-align: center;
+    padding: 16px;
+  }
+
+  .filter-nav {
+    gap: 8px;
+  }
+
+  .filter-pill {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+}
